@@ -1,4 +1,5 @@
 // Cart Model - Mongoose Schema for Cart Collection
+// Stores shopping cart items with product references and quantities
 const mongoose = require('mongoose');
 
 const cartItemSchema = new mongoose.Schema({
