@@ -1,0 +1,1 @@
+# -Shoppyglobe-api
