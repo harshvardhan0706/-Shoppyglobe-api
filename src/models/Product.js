@@ -34,6 +34,7 @@ const productSchema = new mongoose.Schema({
     type: String,
     default: ''
   },
+  // Product availability status
   createdAt: {
     type: Date,
     default: Date.now
