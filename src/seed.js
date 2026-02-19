@@ -1,4 +1,5 @@
 // Seed Data - Populate database with sample products
+// Run this script to populate initial product data
 const mongoose = require('mongoose');
 const dotenv = require('dotenv');
 const Product = require('./models/Product');
