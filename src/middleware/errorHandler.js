@@ -1,5 +1,6 @@
 // Error Handling Middleware
 // Catches and handles all errors in the application
+// Supports Mongoose errors, JWT errors, and validation errors
 
 const errorHandler = (err, req, res, next) => {
   console.error(err.stack);
