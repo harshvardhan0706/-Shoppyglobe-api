@@ -45,7 +45,7 @@ const productSchema = new mongoose.Schema({
   }
 });
 
-// Update the updatedAt timestamp before saving
+// Pre-save middleware to update timestamp
 productSchema.pre('save', function(next) {
   this.updatedAt = Date.now();
   next();
