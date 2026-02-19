@@ -1,8 +1,10 @@
 // Cart Routes - API endpoints for Shopping Cart
+// All cart routes require JWT authentication
 // POST /cart - Add product to cart
 // PUT /cart/:id - Update product quantity in cart
 // DELETE /cart/:id - Remove product from cart
 // GET /cart - Get user's cart
+// DELETE /cart - Clear entire cart
 
 const express = require('express');
 const router = express.Router();
