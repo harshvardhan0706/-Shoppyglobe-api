@@ -1,4 +1,5 @@
 // User Model - Mongoose Schema for Users Collection
+// Contains user information with encrypted password storage
 const mongoose = require('mongoose');
 const bcrypt = require('bcryptjs');
 
