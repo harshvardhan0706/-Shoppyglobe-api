@@ -32,7 +32,7 @@ app.use('/api/auth', authRoutes);
 // Error handling middleware
 app.use(errorHandler);
 
-// Root route
+// Root route - API health check
 app.get('/', (req, res) => {
   res.json({
     message: 'Welcome to ShoppyGlobe API',
