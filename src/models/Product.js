@@ -1,4 +1,5 @@
 // Product Model - Mongoose Schema for Products Collection
+// Contains product information including name, price, description, and stock
 const mongoose = require('mongoose');
 
 const productSchema = new mongoose.Schema({
