@@ -1,7 +1,7 @@
 {
   "name": "shoppyglobe-api",
   "version": "1.0.0",
-  "description": "ShoppyGlobe E-commerce API with Node.js, Express, and MongoDB",
+  "description": "ShoppyGlobe E-commerce Backend API with Node.js Express and MongoDB",
   "main": "src/server.js",
   "scripts": {
     "start": "node src/server.js",
