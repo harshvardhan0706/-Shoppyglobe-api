@@ -106,6 +106,7 @@ const products = [
 ];
 
 const seedDatabase = async () => {
+  // Connect to MongoDB and seed products
   try {
     await mongoose.connect(process.env.MONGODB_URI || 'mongodb://localhost:27017/shoppyglobe');
     console.log('Connected to MongoDB');
