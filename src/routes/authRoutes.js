@@ -13,6 +13,7 @@ const { generateToken, protect } = require('../middleware/auth');
 // @desc    Register a new user
 // @access  Public
 router.post('/register', async (req, res, next) => {
+  // Register new user endpoint
   try {
     const { name, email, password } = req.body;
 
