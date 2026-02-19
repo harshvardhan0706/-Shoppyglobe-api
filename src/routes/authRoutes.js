@@ -1,6 +1,8 @@
 // Auth Routes - API endpoints for User Authentication
 // POST /register - Register a new user
 // POST /login - Authenticate user and return JWT token
+// GET /me - Get current user profile
+// PUT /profile - Update user profile
 
 const express = require('express');
 const router = express.Router();
