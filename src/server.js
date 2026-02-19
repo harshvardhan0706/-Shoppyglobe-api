@@ -1,5 +1,6 @@
 // ShoppyGlobe API - Main Server File
 // This is the entry point for the Node.js Express application
+// Configure middleware, routes, and error handling
 
 const express = require('express');
 const cors = require('cors');
