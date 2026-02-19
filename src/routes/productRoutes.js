@@ -1,6 +1,9 @@
 // Product Routes - API endpoints for Products
 // GET /products - Fetch all products
 // GET /products/:id - Fetch single product by ID
+// POST /products - Create new product (admin)
+// PUT /products/:id - Update product (admin)
+// DELETE /products/:id - Delete product (admin)
 
 const express = require('express');
 const router = express.Router();
