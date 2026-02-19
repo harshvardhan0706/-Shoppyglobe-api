@@ -24,6 +24,7 @@ const userSchema = new mongoose.Schema({
     select: false
   },
   role: {
+    // User role for authorization
     type: String,
     enum: ['user', 'admin'],
     default: 'user'
