@@ -16,6 +16,7 @@ const { protect } = require('../middleware/auth');
 // @desc    Get user's cart
 // @access  Private
 router.get('/', protect, async (req, res, next) => {
+  // Get user's cart items
   try {
     let cart = await Cart.findOne({ user: req.user._id }).populate('items.product', 'name price image');
 
