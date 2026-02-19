@@ -3,6 +3,7 @@
 // Supports Mongoose errors, JWT errors, and validation errors
 
 const errorHandler = (err, req, res, next) => {
+  // Log error stack for debugging
   console.error(err.stack);
   
   // Mongoose bad ObjectId
