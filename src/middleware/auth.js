@@ -1,5 +1,6 @@
 // JWT Authentication Middleware
 // Protects routes by verifying JWT tokens
+// Generates tokens for authenticated users
 
 const jwt = require('jsonwebtoken');
 const User = require('../models/User');
