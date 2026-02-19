@@ -1,4 +1,4 @@
-# ShoppyGlobe API
+# Shoppyglobe API
 
 E-commerce Backend API built with Node.js, Express, and MongoDB.
 
