@@ -1,4 +1,5 @@
 // MongoDB Database Connection Configuration
+// Connects to MongoDB using Mongoose ODM
 const mongoose = require('mongoose');
 
 const connectDB = async () => {
