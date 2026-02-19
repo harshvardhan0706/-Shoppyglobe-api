@@ -13,6 +13,7 @@ const Product = require('../models/Product');
 // @desc    Get all products
 // @access  Public
 router.get('/', async (req, res, next) => {
+  // Fetch all products from database
   try {
     const products = await Product.find({});
     res.status(200).json({
